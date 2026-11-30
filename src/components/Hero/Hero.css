@@ -1,3 +1,312 @@
-section {
-  padding: 80px 20px;
+/* Container Principal */
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 72px 6%;
+  background:
+    radial-gradient(circle at 12% 85%, rgba(0, 230, 118, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(253, 224, 71, 0.25) 0%, transparent 45%),
+    #faf9f6;
+  min-height: 82vh;
+  gap: 48px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+}
+
+/* Coluna da Esquerda */
+.hero-content {
+  flex: 1;
+  max-width: 580px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid rgba(8, 47, 29, 0.08);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #374151;
+  letter-spacing: 0.6px;
+  margin-bottom: 24px;
+}
+
+.tag-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.hero-title {
+  font-size: clamp(2.8rem, 4.5vw, 4.1rem);
+  line-height: 1.08;
+  font-weight: 800;
+  color: #082f1d;
+  margin: 0 0 22px 0;
+  letter-spacing: -1.5px;
+}
+
+.highlight-orange {
+  color: #ff4713;
+}
+
+.hero-subtitle {
+  font-size: 1.08rem;
+  color: #4b5563;
+  line-height: 1.65;
+  margin: 0 0 36px 0;
+  max-width: 510px;
+}
+
+/* Botões */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #082f1d;
+  color: #00e676;
+  padding: 15px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(8, 47, 29, 0.18);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0d452b;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(8, 47, 29, 0.24);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #082f1d;
+  padding: 15px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #082f1d;
+  background-color: #f9fafb;
+}
+
+/* Disclaimer */
+.hero-disclaimer {
+  font-size: 0.85rem;
+  color: #4b5563;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.disclaimer-icon-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Coluna da Direita (Imagem e Badges) */
+.hero-image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  max-width: 500px;
+}
+
+/* Moldura Verde em volta da foto */
+.image-frame {
+  width: 100%;
+  padding: 12px;
+  border-radius: 32px;
+  background-color: #082f1d;
+  box-shadow: 0 24px 50px rgba(8, 47, 29, 0.22);
+  box-sizing: border-box;
+}
+
+.hero-image-main {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+}
+
+/* Mascote Transparente Flutuante (Topo Direito) */
+.floating-mascot {
+  position: absolute;
+  top: -34px;
+  right: -24px;
+  z-index: 4;
+  width: 86px;
+  height: auto;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
+  pointer-events: none;
+}
+
+/* Base para Badges Flutuantes */
+.floating-badge {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* Badge Amarelo (Inferior Esquerdo) */
+.yellow-badge {
+  bottom: -22px;
+  left: -28px;
+  background-color: #fde047;
+  padding: 14px 22px;
+  gap: 14px;
+  border-radius: 18px;
+  border: 4px solid #ffffff;
+}
+
+.badge-icon-box {
+  background-color: #082f1d;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.yellow-badge .badge-text {
+  display: flex;
+  flex-direction: column;
+  color: #082f1d;
+}
+
+.yellow-badge strong {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+}
+
+.yellow-badge span {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+/* Badge Rosa (Inferior Direito) */
+.pink-badge {
+  bottom: 16px;
+  right: -20px;
+  background-color: #ff3b7c;
+  color: #ffffff;
+  padding: 10px 18px;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 50px;
+  border: 3px solid #ffffff;
+  transform: rotate(-3deg);
+}
+
+.pink-badge-icon {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 48px 5% 72px;
+  }
+
+  .hero-subtitle {
+    margin: 0 auto 32px auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-disclaimer {
+    justify-content: center;
+    margin-bottom: 36px;
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+    max-width: 460px;
+  }
+
+  .floating-mascot {
+    top: -26px;
+    right: -12px;
+    width: 72px;
+  }
+
+  .yellow-badge {
+    left: -10px;
+    bottom: -20px;
+    padding: 12px 16px;
+  }
+
+  .pink-badge {
+    right: -10px;
+    bottom: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-image-main {
+    height: 360px;
+  }
+
+  .floating-mascot {
+    width: 64px;
+    right: 4px;
+  }
+
+  .yellow-badge {
+    left: 8px;
+    bottom: -24px;
+  }
+
+  .pink-badge {
+    right: 8px;
+    bottom: 58px;
+    font-size: 0.75rem;
+    padding: 8px 14px;
+  }
 }
