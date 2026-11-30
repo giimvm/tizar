@@ -1,7 +1,7 @@
 .como-funciona {
   margin-bottom: clamp(40px, 5.2vw, 58px);
   padding: clamp(44px, 5.8vw, 64px) clamp(20px, 4.6vw, 50px) 0;
-  background-color: #f5f2eb;
+  background-color: #FCFBF7;
 }
 
 .como-funciona-panel {
@@ -9,8 +9,8 @@
   max-width: 1024px;
   margin: 0 auto;
   padding: clamp(44px, 5.8vw, 64px) 0;
-  background-color: #f8f5ee;
-  border-block: 1px solid #e7e2d6;
+  background-color: #FCFBF7;
+  border-block: 1px solid #FCFBF7;
 }
 
 .como-funciona .como-funciona-header {
@@ -41,19 +41,19 @@
 }
 
 .como-funciona .section-title {
-  max-width: 620px;
-  margin: 0 auto clamp(10px, 1.1vw, 12px);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   color: #063825;
-  font-family: "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: clamp(28px, 3.62vw, 40px);
-  font-weight: 700;
-  line-height: 1;
+  margin-bottom: 16px;
+  line-height: 1.2;
 }
 
 .como-funciona .section-description {
   max-width: 600px;
   margin: 0 auto;
-  color: #475569;
+  color: #434D56;
   font-family: Inter, Arial, sans-serif;
   font-size: clamp(12px, 1.45vw, 16px);
   line-height: 1.45;
