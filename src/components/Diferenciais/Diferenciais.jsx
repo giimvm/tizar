@@ -5,6 +5,7 @@ const svgProps = {
   xmlns: 'http://www.w3.org/2000/svg',
 };
 
+// Lista de cards com os diferenciais competitivos
 const diferenciais = [
   {
     id: 1,
