@@ -4,6 +4,7 @@ import ComoFunciona from "./components/ComoFunciona/ComoFunciona";
 import AreasAtuacao from "./components/AreasAtuacao/AreasAtuacao";
 import Diferenciais from "./components/Diferenciais/Diferenciais";
 import Resultados from "./components/Resultados/Resultados";
+import ModeloComercial from './components/ModeloComercial/ModeloComercial'
 import Contato from "./components/Contato/Contato";
 import Footer from "./components/Footer/Footer";
 
@@ -16,6 +17,7 @@ function App() {
       <AreasAtuacao />
       <Diferenciais />
       <Resultados />
+      <ModeloComercial/>      
       <Contato />
       <Footer />
     </>
