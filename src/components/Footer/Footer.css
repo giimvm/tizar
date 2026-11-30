@@ -1,3 +1,140 @@
-section {
-  padding: 80px 20px;
+/* Tokens usados (variables.css): --tizar-forest, --tizar-neon,
+   --tizar-white, --tizar-border-warm. */
+/* Caixa do rodapé: fundo branco com uma linha fina no topo. */
+.footer {
+  --stone-500: #78716c; /* texto neutro / copyright (Story Guide 2.3) */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+
+  padding: 48px 24px 52px;
+  border-top: 1px solid var(--tizar-border-warm, #e7e2d6);
+  background: var(--tizar-white, #fff);
+  font-family: var(--font-ui);
+}
+
+/* Limita a largura do conteúdo (1104px) e centraliza. */
+.footer__container {
+  max-width: 1104px;
+  margin: 0 auto;
+}
+
+/* Linha de cima: marca à esquerda e links à direita. */
+.footer__topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Grupo com logo, nome e slogan, lado a lado. */
+.footer__marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Círculo verde escuro onde fica a estrela. */
+.footer__logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--tizar-forest, #063825);
+  color: var(--tizar-neon, #00e676);
+}
+
+/* Nome "Tizar". */
+.footer__nome {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--tizar-forest, #063825);
+}
+
+/* Frase pequena ao lado do nome. */
+.footer__slogan {
+  margin-left: 6px;
+  font-size: 0.75rem;
+  color: var(--stone-500);
+}
+
+/* Grupo de links. O flex-wrap deixa os links quebrarem de linha se faltar espaço. */
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* Cada link do rodapé. */
+.footer__nav a {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--tizar-forest, #063825);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.footer__nav a:hover {
+  opacity: 0.65;
+}
+
+.footer__nav a:focus-visible {
+  outline: 2px solid var(--tizar-forest, #063825);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Linha fina que separa as duas partes do rodapé. */
+.footer__divisor {
+  margin: 32px 0 22px;
+  border: none;
+  border-top: 1px solid var(--tizar-border-warm, #e7e2d6);
+}
+
+/* Linha de baixo: copyright à esquerda e contato à direita. */
+.footer__base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.footer__base small {
+  font-size: 0.75rem;
+  color: var(--stone-500);
+}
+
+/* Texto de contato com a bolinha verde na frente. */
+.footer__contato {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bolinha verde. */
+.footer__ponto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--tizar-neon, #00e676);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 820px) {
+  .footer__topo,
+  .footer__base {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__marca {
+    flex-wrap: wrap;
+  }
+
+  .footer__slogan {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
 }
