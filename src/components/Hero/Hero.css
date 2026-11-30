@@ -37,7 +37,9 @@
 }
 
 .tag-icon {
-  color: #ff4713;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -75,18 +77,18 @@
   align-items: center;
   gap: 10px;
   background-color: #082f1d;
-  color: #ffffff;
+  color: #00e676;
   padding: 15px 28px;
   border-radius: 50px;
   text-decoration: none;
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 700;
   box-shadow: 0 8px 20px rgba(8, 47, 29, 0.18);
   transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-primary:hover {
-  background-color: #051e12;
+  background-color: #0d452b;
   transform: translateY(-2px);
   box-shadow: 0 12px 24px rgba(8, 47, 29, 0.24);
 }
@@ -121,15 +123,10 @@
   gap: 8px;
 }
 
-.disclaimer-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background-color: rgba(0, 230, 118, 0.2);
-  color: #082f1d;
+.disclaimer-icon-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -142,34 +139,33 @@
   max-width: 500px;
 }
 
+/* Moldura Verde em volta da foto */
 .image-frame {
   width: 100%;
-  border-radius: 26px;
-  overflow: hidden;
-  box-shadow: 0 24px 50px rgba(8, 47, 29, 0.14);
-  border: 4px solid #ffffff;
+  padding: 12px;
+  border-radius: 32px;
   background-color: #082f1d;
+  box-shadow: 0 24px 50px rgba(8, 47, 29, 0.22);
+  box-sizing: border-box;
 }
 
 .hero-image-main {
   width: 100%;
   height: 440px;
   object-fit: cover;
+  border-radius: 22px;
   display: block;
 }
 
-/* Mascote Flutuante (Topo Direito) */
+/* Mascote Transparente Flutuante (Topo Direito) */
 .floating-mascot {
   position: absolute;
-  top: -28px;
-  right: -20px;
-  z-index: 3;
-  width: 72px;
+  top: -34px;
+  right: -24px;
+  z-index: 4;
+  width: 86px;
   height: auto;
-  border-radius: 18px;
-  background-color: #ffffff;
-  padding: 6px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.15));
   pointer-events: none;
 }
 
@@ -195,7 +191,6 @@
 
 .badge-icon-box {
   background-color: #082f1d;
-  color: #00e676;
   width: 42px;
   height: 42px;
   border-radius: 12px;
@@ -240,6 +235,14 @@
   transform: rotate(-3deg);
 }
 
+.pink-badge-icon {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
 /* Responsividade */
 @media (max-width: 1024px) {
   .hero-container {
@@ -268,9 +271,9 @@
   }
 
   .floating-mascot {
-    top: -22px;
-    right: -10px;
-    width: 64px;
+    top: -26px;
+    right: -12px;
+    width: 72px;
   }
 
   .yellow-badge {
@@ -291,7 +294,7 @@
   }
 
   .floating-mascot {
-    width: 58px;
+    width: 64px;
     right: 4px;
   }
 

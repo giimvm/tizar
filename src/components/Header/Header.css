@@ -58,9 +58,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   background-color: #00e676;
   color: #082f1d;
-  padding: 0.65rem 1.5rem;
+  padding: 0.65rem 1.4rem;
   border-radius: 50px;
   text-decoration: none;
   font-size: 0.9rem;
@@ -73,6 +74,13 @@
   background-color: #00d46b;
   transform: translateY(-1px);
   box-shadow: 0 6px 16px rgba(0, 230, 118, 0.35);
+}
+
+.cta-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .mobile-cta,

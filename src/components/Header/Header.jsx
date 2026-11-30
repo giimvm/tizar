@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './Header.css';
+import zapIcon from '../../assets/icons/zap logo.png';
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -15,7 +16,7 @@ const Header = () => {
           <span className="logo-text">Tizar</span>
         </a>
 
-        {/* Navegação Desktop */}
+        {/* Navegação Desktop e Mobile */}
         <nav className={`header-nav ${menuOpen ? 'open' : ''}`}>
           <ul>
             <li><a href="#nossa-solucao" onClick={closeMenu}>Nossa solução</a></li>
@@ -24,17 +25,20 @@ const Header = () => {
             <li><a href="#diferenciais" onClick={closeMenu}>Diferenciais</a></li>
             <li><a href="#resultados" onClick={closeMenu}>Resultados</a></li>
           </ul>
-          {/* CTA visível dentro do menu no mobile */}
           <div className="mobile-cta">
             <a href="#contato" className="btn-cta" onClick={closeMenu}>
-              Falar com a Tizar
+              <img src={zapIcon} alt="" className="cta-icon" />
+              <span>Falar com a Tizar</span>
             </a>
           </div>
         </nav>
 
         {/* Botão CTA Desktop */}
         <div className="header-cta">
-          <a href="#contato" className="btn-cta">Falar com a Tizar</a>
+          <a href="#contato" className="btn-cta">
+            <img src={zapIcon} alt="" className="cta-icon" />
+            <span>Falar com a Tizar</span>
+          </a>
         </div>
 
         {/* Botão Hambúrguer (Mobile) */}

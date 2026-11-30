@@ -1,7 +1,9 @@
 import React from 'react';
 import './Hero.css';
 import heroImg from '../../assets/images/PessoaComprando.jpeg';
-import mascotIcon from '../../assets/icons/SVG.jpg';
+import mascotIcon from '../../assets/icons/Ilustração Personagem Gestual Celebrando (Estilo Le Piantagioni IMAGE_2 & IMAGE_5).png';
+import starIcon from '../../assets/icons/estrela vermelha.png';
+import checkIcon from '../../assets/icons/verificado verde.png';
 
 const Hero = () => {
   return (
@@ -9,9 +11,7 @@ const Hero = () => {
       {/* Coluna da Esquerda: Conteúdo de Texto */}
       <div className="hero-content">
         <div className="hero-tag">
-          <svg className="tag-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z" />
-          </svg>
+          <img src={starIcon} alt="" className="tag-icon" />
           <span>CRESCIMENTO COMO SERVIÇO PARA VAREJO ALIMENTAR</span>
         </div>
 
@@ -39,18 +39,14 @@ const Hero = () => {
         </div>
 
         <div className="hero-disclaimer">
-          <span className="disclaimer-icon">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-              <polyline points="20 6 9 17 4 12"></polyline>
-            </svg>
-          </span>
+          <img src={checkIcon} alt="" className="disclaimer-icon-img" />
           <span>Sem burocracia comercial • Integração em menos de 10 dias</span>
         </div>
       </div>
 
       {/* Coluna da Direita: Imagem e Badges Flutuantes */}
       <div className="hero-image-wrapper">
-        {/* Mascote flutuante no topo direito */}
+        {/* Mascote transparente flutuante no topo direito */}
         <img
           src={mascotIcon}
           alt="Mascote Tizar"
@@ -69,7 +65,7 @@ const Hero = () => {
         {/* Badge flutuante amarelo (Inferior Esquerdo) */}
         <div className="floating-badge yellow-badge">
           <div className="badge-icon-box">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00e676" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
               <polyline points="17 6 23 6 23 12"></polyline>
             </svg>
@@ -82,9 +78,7 @@ const Hero = () => {
 
         {/* Badge flutuante rosa (Inferior Direito) */}
         <div className="floating-badge pink-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z" />
-          </svg>
+          <img src={starIcon} alt="" className="pink-badge-icon" />
           <span>Foco Total em Resultado</span>
         </div>
       </div>
