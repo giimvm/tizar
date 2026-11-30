@@ -45,7 +45,7 @@ function ComoFunciona() {
   ];
 
   return (
-    <section className="como-funciona" aria-labelledby="como-funciona-title">
+    <section className="como-funciona" id="como-funciona" aria-labelledby="como-funciona-title">
       <div className="como-funciona-panel">
         <header className="como-funciona-header">
           <span className="section-tag">
