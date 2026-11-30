@@ -32,7 +32,6 @@
   line-height: 1.6;
 }
 
-/* Grid de Cards */
 .diferenciais__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -41,7 +40,6 @@
   margin-bottom: 70px;
 }
 
-/* Card base: as cores vêm das variáveis definidas em cada variante */
 .diferenciais__card {
   --base: #ffffff;
   --glow: #dcf8ee;
