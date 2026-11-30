@@ -31,12 +31,13 @@
 }
 
 .section-title {
-  margin-bottom: 8px;
-  color: #063825;
-  font-family: "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: 40px;
-  font-weight: 700;
-  line-height: 1.05;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f2d1a;
+  margin-bottom: 16px;
+  line-height: 1.2;
 }
 
 .section-description {
