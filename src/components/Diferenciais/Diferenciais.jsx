@@ -10,6 +10,7 @@ const svgProps = {
   strokeLinejoin: 'round',
 };
 
+// Lista de cards com os diferenciais competitivos
 const diferenciais = [
   {
     id: 1,
