@@ -122,62 +122,8 @@ const diferenciais = [
 
 function Diferenciais() {
   return (
-    <section className="diferenciais" id="diferenciais">
-      <div className="diferenciais__container">
-
-        <div className="diferenciais__header">
-          <h2 className="diferenciais__titulo">Por que a Tizar é diferente?</h2>
-          <p className="diferenciais__subtitulo">
-            Gestão ativa de ponta a ponta na sua cadeia com incentivos 100% alinhados
-            <br />
-            ao seu crescimento real.
-          </p>
-        </div>
-
-        <div className="diferenciais__grid">
-          {diferenciais.map((item) => (
-            <div
-              key={item.id}
-              className="diferenciais__card"
-              style={{
-                background: `radial-gradient(circle 170px at 100% 0%, ${item.cardGlow} 0%, transparent 100%), ${item.cardBase}`,
-                borderColor: item.borderColor,
-              }}
-            >
-              <div
-                className="diferenciais__card-icon"
-                style={{ backgroundColor: item.iconBg, color: item.iconColor }}
-              >
-                {item.icon}
-              </div>
-              <h3 className="diferenciais__card-titulo">{item.titulo}</h3>
-              <p className="diferenciais__card-descricao">{item.descricao}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="diferenciais__cta">
-          <span className="diferenciais__cta-badge">
-            <span className="diferenciais__cta-badge-dot" />
-            PRÓXIMO PASSO
-          </span>
-          <h3 className="diferenciais__cta-titulo">
-            Pronto para colocar a Tizar na sua operação?
-          </h3>
-          <p className="diferenciais__cta-subtitulo">
-            Simulamos o potencial de ganho de margem para sua rede sem compromisso.
-          </p>
-          <div className="diferenciais__cta-botoes">
-            <a href="#contato" className="diferenciais__btn diferenciais__btn--primario">
-              Falar com a Tizar →
-            </a>
-            <a href="#como-funciona" className="diferenciais__btn diferenciais__btn--secundario">
-              Conhecer o Modelo
-            </a>
-          </div>
-        </div>
-
-      </div>
+    <section>
+      <h2>Diferenciais</h2>
     </section>
   );
 }
