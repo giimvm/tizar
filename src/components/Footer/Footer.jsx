@@ -4,7 +4,7 @@ import './Footer.css'
 
 // Links do rodapé. O "href" com # leva a página até o elemento que tem
 // aquele id. Por exemplo, "#contato" rola até a seção de contato.
-// Os ids de "como-funciona", "verticais" e "diferenciais" precisam existir.
+// Os ids de "como-funciona", "verticais" e "diferenciais" precisam existir
 // nas seções feitas pelos outros integrantes para esses links funcionarem.
 const links = [
   { label: 'Modelo', href: '#modelo' },
