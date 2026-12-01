@@ -55,15 +55,15 @@
   margin: 0 auto;
   color: #434D56;
   font-family: Inter, Arial, sans-serif;
-  font-size: clamp(12px, 1.45vw, 16px);
+  font-size: clamp(14px, 1.45vw, 16px);
   line-height: 1.45;
 }
 
 .como-funciona .cards {
   display: flex;
-  width: min(60%, 600px);
+  width: min(100%, 600px);
   flex-direction: column;
-  gap: clamp(9px, 1.2vw, 13px);
+  gap: clamp(10px, 1.2vw, 13px);
   margin: 0 auto;
 }
 
@@ -75,10 +75,10 @@
   --tag-color: #065f46;
 
   display: flex;
-  min-height: clamp(66px, 8.7vw, 96px);
+  min-height: clamp(80px, 8.7vw, 96px);
   align-items: center;
-  gap: clamp(8px, 1.1vw, 12px);
-  padding: clamp(10px, 1.45vw, 16px);
+  gap: clamp(10px, 1.1vw, 12px);
+  padding: clamp(14px, 1.45vw, 16px);
   background-color: #fff;
   border: 2px solid var(--card-border);
   border-radius: clamp(12px, 1.65vw, 18px);
@@ -125,8 +125,8 @@
 
 .como-funciona .card-day {
   display: flex;
-  width: clamp(30px, 3.9vw, 44px);
-  height: clamp(30px, 3.9vw, 44px);
+  width: clamp(38px, 3.9vw, 44px);
+  height: clamp(38px, 3.9vw, 44px);
   flex: 0 0 auto;
   flex-direction: column;
   align-items: center;
@@ -135,7 +135,7 @@
   background-color: var(--day-background);
   border-radius: clamp(9px, 1.1vw, 12px);
   font-family: Inter, Arial, sans-serif;
-  font-size: clamp(8px, 0.9vw, 10px);
+  font-size: clamp(9px, 0.9vw, 10px);
   font-weight: 700;
   line-height: 1.05;
   text-align: center;
@@ -160,7 +160,7 @@
   margin: 0;
   color: #063825;
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
-  font-size: clamp(12px, 1.63vw, 18px);
+  font-size: clamp(15px, 1.63vw, 18px);
   font-weight: 700;
   line-height: 1.2;
 }
@@ -171,7 +171,7 @@
   background-color: var(--tag-background);
   border-radius: 999px;
   font-family: Inter, Arial, sans-serif;
-  font-size: clamp(7px, 0.72vw, 8px);
+  font-size: clamp(9px, 0.72vw, 10px);
   font-weight: 700;
   line-height: 1.2;
   white-space: nowrap;
@@ -181,7 +181,7 @@
   margin: 0;
   color: #475569;
   font-family: Inter, Arial, sans-serif;
-  font-size: clamp(10px, 1.27vw, 14px);
+  font-size: clamp(13px, 1.27vw, 14px);
   line-height: 1.45;
 }
 
@@ -236,6 +236,6 @@
   }
 
   .como-funciona .card-body p {
-    font-size: 12px;
+    font-size: 13px;
   }
 }
