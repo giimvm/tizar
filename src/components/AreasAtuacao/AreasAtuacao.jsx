@@ -29,7 +29,7 @@ function AreasAtuacao() {
   ];
 
   return (
-    <section className="areas-atuacao" id="verticais">
+    <section className="areas-atuacao" id="areas-de-atuacao">
       <div className="areas-container">
         <header className="areas-header">
           <span className="section-tag">

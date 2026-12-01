@@ -9,7 +9,7 @@ import './Footer.css'
 const links = [
   { label: 'Modelo', href: '#modelo' },
   { label: 'Como Funciona', href: '#como-funciona' },
-  { label: 'Verticais', href: '#verticais' },
+  { label: 'Áreas de Atuação', href: '#areas-de-atuacao' },
   { label: 'Diferenciais', href: '#diferenciais' },
   { label: 'Contato', href: '#contato' },
 ]
