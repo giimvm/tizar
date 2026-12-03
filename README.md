@@ -37,6 +37,7 @@ src/
 │   ├── AreasAtuacao/
 │   ├── Diferenciais/
 │   ├── Resultados/
+│   ├── ModeloComercial/
 │   ├── Contato/
 │   └── Footer/
 │
@@ -164,10 +165,10 @@ git commit -m "docs: atualiza README"
 
 | Integrante | Responsável |
 |------------|-------------|
-| Integrante 1 | Header + Hero |
-| Integrante 2 | Como Funciona + Áreas de Atuação |
-| Integrante 3 | Diferenciais + Resultados |
-| Integrante 4 | Contato + Footer |
+| Luann Gabriel | Header + Hero |
+| Giovana Monteiro | Como Funciona + Áreas de Atuação |
+| Letícia Minucelli | Diferenciais + Resultados |
+| Luan Alves | Modelo Comercial + Contato + Footer |
 
 ---
 
