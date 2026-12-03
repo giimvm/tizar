@@ -1,3 +1,343 @@
-section {
-  padding: 80px 20px;
+/* Tokens usados (variables.css): --tizar-forest, --tizar-neon, --tizar-orange,
+   --tizar-yellow, --tizar-pink, --tizar-bg-cream, --tizar-white,
+   --tizar-border-form, --tizar-text-body, --tizar-text-placeholder.
+   Os valores com fallback vêm do Story Guide. */
+/* Caixa da seção inteira, com fundo creme. */
+.contato {
+  --nda-fundo: #fffdf5;
+  --nda-borda: #fde047;
+  --nda-texto: #78350f;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+
+  position: relative;
+  overflow: hidden;
+  scroll-margin-top: 90px;
+  padding: 110px 24px;
+  background: var(--tizar-bg-cream, #fcfbf7);
+  font-family: var(--font-ui);
+}
+
+/* Blur rosa decorativo: #FF6090 @ 15%, blur 128px, 320×320 */
+.contato::after {
+  content: '';
+  position: absolute;
+  right: 8%;
+  bottom: 4%;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: rgba(255, 96, 144, 0.15);
+  filter: blur(128px);
+  pointer-events: none;
+}
+
+/* Duas colunas: textos à esquerda (1 parte) e formulário à direita (1,45 parte). */
+.contato__container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+  gap: 64px;
+  align-items: start;
+  max-width: 1104px;
+  margin: 0 auto;
+}
+
+/* ---------- Coluna esquerda ---------- */
+/* Etiqueta rosa "VAMOS CONVERSAR". */
+.contato__selo {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--tizar-pink, #ff6090);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+/* Título "Fale com a Tizar." */
+.contato__titulo {
+  margin: 8px 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--tizar-forest, #063825);
+}
+
+/* Parágrafo de apoio abaixo do título. */
+.contato__texto {
+  max-width: 420px;
+  margin: 0 0 32px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--tizar-text-body, #434d56);
+}
+
+/* Lista dos 3 cards de contato, um embaixo do outro. */
+.contato__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Card de contato: ícone à esquerda e texto à direita. */
+.contato-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--tizar-border-form, #eae4dc);
+  border-radius: 16px;
+  background: var(--tizar-white, #fff);
+}
+
+/* Quadradinho colorido onde fica o ícone. */
+.contato-item__icone {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+/* Cores do ícone de e-mail (verde escuro). */
+.contato-item__icone--forest {
+  background: var(--tizar-forest, #063825);
+  color: var(--tizar-neon, #00e676);
+}
+
+/* Cores do ícone de telefone (amarelo). */
+.contato-item__icone--yellow {
+  background: var(--tizar-yellow, #ffea3b);
+  color: var(--tizar-forest, #063825);
+}
+
+/* Cores do ícone de localização (laranja). */
+.contato-item__icone--orange {
+  background: var(--tizar-orange, #ff3d00);
+  color: #fff;
+}
+
+/* Texto dentro do card de contato. */
+.contato-item__texto {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--tizar-forest, #063825);
+}
+
+/* Box NDA (Amarelo Solar) */
+/* Caixa amarela do aviso de confidencialidade. */
+.contato__nda {
+  padding: 18px 20px;
+  border: 2px solid var(--nda-borda);
+  border-radius: 22px;
+  background: #fef9c3;
+  color: var(--nda-texto);
+}
+
+.contato__nda-titulo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.contato__nda p {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+/* ---------- Formulário ---------- */
+/* Cartão branco do formulário, com cantos bem arredondados e sombra suave. */
+.contato-form {
+  padding: 40px;
+  border: 1px solid var(--tizar-border-form, #eae4dc);
+  border-radius: 40px;
+  background: var(--tizar-white, #fff);
+  box-shadow: 0 18px 40px rgba(6, 56, 37, 0.08);
+}
+
+/* Um campo do formulário: rótulo em cima e caixa de digitação embaixo. */
+.contato-form__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Linha com dois campos lado a lado (telefone e e-mail). */
+.contato-form__linha {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Rótulo de cada campo, em letras pequenas. */
+.contato-form label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--tizar-forest, #063825);
+}
+
+/* Caixa de digitação. */
+.contato-form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 18px;
+  border: 2px solid var(--tizar-border-form, #eae4dc);
+  border-radius: 16px;
+  background: var(--tizar-white, #fff);
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  color: var(--tizar-forest, #063825);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Texto de exemplo que aparece dentro da caixa vazia. */
+.contato-form input::placeholder {
+  color: var(--tizar-text-placeholder, #6b7280);
+}
+
+/* Quando a pessoa clica na caixa: borda verde e um brilho em volta. */
+.contato-form input:focus {
+  outline: none;
+  border-color: var(--tizar-neon, #00e676);
+  box-shadow: 0 0 0 4px rgba(0, 230, 118, 0.18);
+}
+
+/* Linha com os dois botões. */
+.contato-form__acoes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* Botão principal verde. */
+.contato-form__enviar {
+  height: 48px;
+  padding: 0 32px;
+  border: none;
+  border-radius: 999px;
+  background: var(--tizar-neon, #00e676);
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--tizar-forest, #063825);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+/* Botão principal quando o mouse passa por cima: sobe um pouco e ganha sombra. */
+.contato-form__enviar:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0, 230, 118, 0.35);
+}
+
+/* Botão secundário, só com contorno. */
+.contato-form__limpar {
+  height: 44px;
+  padding: 0 22px;
+  border: 2px solid var(--tizar-border-form, #eae4dc);
+  border-radius: 999px;
+  background: var(--tizar-white, #fff);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--tizar-forest, #063825);
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+/* Botão secundário com o mouse em cima: contorno mais escuro. */
+.contato-form__limpar:hover {
+  border-color: var(--tizar-forest, #063825);
+}
+
+.contato-form__enviar:focus-visible,
+.contato-form__limpar:focus-visible {
+  outline: 3px solid var(--tizar-forest, #063825);
+  outline-offset: 2px;
+}
+
+/* Mensagem verde de sucesso, mostrada depois de enviar. */
+.contato-form__sucesso {
+  margin: 20px 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #065f46;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+  .contato {
+    padding: 72px 20px;
+  }
+
+  .contato__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contato-form {
+    padding: 28px 22px;
+    border-radius: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  .contato-form__linha {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contato-form__acoes {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* ---------- Validação e estados do envio ---------- */
+/* Caixa com erro: borda vermelha. O React liga isso com o atributo aria-invalid. */
+.contato-form input[aria-invalid='true'] {
+  border-color: #dc2626;
+}
+
+.contato-form input[aria-invalid='true']:focus {
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.15);
+}
+
+/* Mensagem de erro pequena embaixo de cada campo. */
+.contato-form__erro {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+/* Aviso de erro geral, mostrado se o envio falhar. */
+.contato-form__erro-geral {
+  margin: 20px 0 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fef2f2;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+/* Botões desativados enquanto a mensagem está sendo enviada. */
+.contato-form__enviar:disabled,
+.contato-form__limpar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
